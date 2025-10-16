@@ -1,8 +1,5 @@
 # Implementazione modelli di Keras
 
-Experience the **fastest**, *most intuitive*, and ~~hassle-free~~ Markdown editor online!  
-Create and preview Markdown instantly with **GitHub Flavored Markdown (GFM)** support.
-
 This project implements some AI models with the library Keras and sklearn.
 The dataset used is CityLearn Challenge 2023.  
 
